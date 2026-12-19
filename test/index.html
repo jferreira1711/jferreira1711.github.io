@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Тест: какой у вас уровень испанского? · Испанский для жизни</title>
+<meta name="description" content="Бесплатный тест уровня испанского от A1 до C1: 30 вопросов, 5 на слух, результат и разбор ошибок сразу.">
+<meta property="og:title" content="Тест: какой у вас уровень испанского?"><meta property="og:description" content="30 вопросов от A1 до C1, 5 на слух. Результат и разбор ошибок сразу."><meta property="og:image" content="https://jferreira1711.github.io/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#EFE7D9;--paper:#FBF8F1;--red:#D8432F;--blue:#1F3FA8;--yel:#F5C542;--ink:#1D1B19;--mut:#6E675D;--ok:#1F7A4D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font:400 16px/1.5 Inter,system-ui,sans-serif;min-height:100vh}
+.hero{background:var(--red);color:var(--paper);padding:34px 22px 66px;
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),95% 100%,89% calc(100% - 16px),82% 100%,75% calc(100% - 18px),68% 100%,60% calc(100% - 14px),52% 100%,45% calc(100% - 18px),37% 100%,30% calc(100% - 15px),22% 100%,15% calc(100% - 19px),8% 100%,0 calc(100% - 16px))}
+.wrap{max-width:600px;margin:0 auto}
+.k{font:700 11px Inter;letter-spacing:2.4px;text-transform:uppercase}
+h1{font:italic 500 36px/1.08 Lora;margin:14px 0 10px}
+.hero p{opacity:.93;max-width:470px}
+.who{display:flex;align-items:center;gap:12px;margin-top:20px}
+.who img{width:52px;height:52px;border-radius:50%;border:3px solid var(--paper);object-fit:cover}
+.who b{font:italic 600 18px Lora;display:block}.who small{opacity:.85;font-size:13px}
+main{padding:8px 16px 40px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 18px}
+.facts div{background:var(--paper);padding:12px 8px;text-align:center;font-size:12.5px;color:var(--mut);border-radius:4px}
+.facts b{display:block;font:italic 600 24px/1.1 Lora;color:var(--ink)}
+.big{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;border-radius:40px;padding:15px 18px;font:800 16px Inter;cursor:pointer;background:var(--blue);color:var(--paper);text-decoration:none}
+.big.red{background:var(--red)}.big.light{background:var(--paper);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.big:active,.op:active,.au:active{transform:scale(.98)}
+.note{font-size:13.5px;color:var(--mut);margin-top:12px;text-align:center}
+.bar{height:8px;background:#E0D6C4;border-radius:8px;overflow:hidden;margin:18px 0 6px}
+.bar i{display:block;height:100%;background:var(--red);transition:width .3s}
+.meta{display:flex;justify-content:space-between;font:700 11px Inter;letter-spacing:1.8px;text-transform:uppercase;color:var(--mut)}
+.card{background:var(--paper);padding:22px 18px 18px;margin-top:12px;border-radius:4px;box-shadow:0 1px 0 #E2D8C7}
+.ru{font:600 13px Inter;letter-spacing:.3px;color:var(--mut);margin-bottom:6px}
+.es{font:650 22px/1.35 Inter;margin-bottom:16px}
+.gap{display:inline-block;min-width:74px;border-bottom:3px solid var(--red);margin:0 3px}
+.es mark{background:linear-gradient(transparent 58%,var(--yel) 58%,var(--yel) 92%,transparent 92%);color:inherit;padding:0 2px}
+.aus{display:flex;gap:8px;margin:2px 0 18px}
+.au{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:30px;padding:12px;font:700 14px Inter;cursor:pointer;background:var(--blue);color:var(--paper)}
+.au.slow{background:var(--ink)}
+.au span,.big span{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--yel);color:var(--ink);font-size:10px}
+.au.on span{animation:p 1s infinite}@keyframes p{50%{transform:scale(1.2)}}
+.ops{display:grid;gap:8px}
+.op{display:flex;align-items:center;gap:12px;text-align:left;width:100%;background:#fff;border:2px solid #E2D8C7;border-radius:10px;padding:12px 14px;font:600 16px Inter;color:var(--ink);cursor:pointer}
+.op b{flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--cream);font:700 13px Inter}
+.op.ok{border-color:var(--ok);background:#EAF5EE}.op.ok b{background:var(--ok);color:#fff}
+.op.bad{border-color:var(--red);background:#FBEAE6}.op.bad b{background:var(--red);color:#fff}
+.op[disabled]{cursor:default}
+.ex{display:none;margin-top:14px;padding:12px 14px;border-left:4px solid var(--yel);background:#FFF8E3;font-size:14.5px}
+.ex.show{display:block}.ex i{font-family:Lora,serif}
+.next{margin-top:14px;display:none}.next.show{display:flex}
+.res{background:var(--ink);color:var(--paper);padding:26px 20px 24px;border-radius:4px;margin-top:14px;text-align:center}
+.res .lvl{font:italic 600 96px/1 Lora;color:var(--yel);margin:10px 0 4px}
+.res h2{font:italic 500 26px/1.15 Lora;margin-bottom:6px}
+.res p{opacity:.92;font-size:15px;max-width:440px;margin:8px auto 0}
+.score{font:700 12px Inter;letter-spacing:2px;text-transform:uppercase;opacity:.8}
+.lv{display:grid;grid-template-columns:34px 1fr 38px;align-items:center;gap:10px;margin:8px 0;font:700 14px Inter}
+.lv .t{height:12px;background:#E0D6C4;border-radius:10px;overflow:hidden}.lv .t i{display:block;height:100%;background:var(--blue)}
+.lv .s{text-align:right;color:var(--mut)}
+h3{font:italic 500 23px/1.2 Lora;margin:26px 0 8px}
+.cta{background:var(--blue);color:var(--paper);padding:24px 20px;margin-top:18px;border-radius:4px}
+.cta h3{margin:6px 0 8px;color:var(--paper)}.cta p{font-size:15px;opacity:.95;margin-bottom:16px}
+.kw{background:var(--yel);color:var(--ink);padding:1px 7px;font-weight:800}
+.gift{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--red);color:var(--paper);padding:18px;border-radius:4px;margin-top:12px;text-decoration:none}
+.gift b{font:italic 600 19px/1.2 Lora;display:block}.gift small{font:700 11px Inter;letter-spacing:1.8px;text-transform:uppercase;color:var(--yel)}
+.gift .ar{flex:none;width:40px;height:40px;border-radius:50%;background:var(--yel);color:var(--ink);display:grid;place-items:center;font-weight:800}
+.mis{background:var(--paper);padding:12px 14px;margin:8px 0;border-radius:4px;font-size:14.5px}
+.mis .q{font-weight:650}.mis .a{color:var(--ok);font-weight:700}.mis .y{color:var(--red);text-decoration:line-through}
+.mis .e{color:var(--mut);font-size:13.5px;margin-top:3px}
+.again{margin-top:16px}
+footer{text-align:center;font:600 11px Inter;letter-spacing:2px;text-transform:uppercase;color:var(--mut);padding:10px 0 30px}
+[hidden]{display:none!important}
+.run .hero{padding:18px 22px 44px}.run .hero p,.run .who{display:none}.run h1{font-size:26px;margin:8px 0 0}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<div class="k">Бесплатный тест · 🇪🇸🌎</div>
+<h1>Какой у вас уровень испанского?</h1>
+<p>30 вопросов от A1 до C1: грамматика, живые выражения и 5 заданий на слух. В конце — ваш уровень, разбор ошибок и что учить дальше.</p>
+<div class="who"><img src="../sebastian.jpg" alt="Сэбастиан"><div><b>Сэбастиан</b><small>носитель испанского из Колумбии</small></div></div>
+</div></header>
+<main class="wrap">
+<section id="intro">
+<div class="facts"><div><b>30</b>вопросов</div><div><b>~10</b>минут</div><div><b>5</b>на слух 🎧</div></div>
+<button class="big red" id="go">Начать тест →</button>
+<p class="note">Без словаря и без подсказок — так результат будет честным. Включите звук.</p>
+<p class="note"><a href="test-nivel-TEST.pdf" download style="color:var(--blue);font-weight:700">↓ Скачать PDF-версию для печати</a></p>
+</section>
+<section id="quiz" hidden>
+<div class="bar"><i id="bar"></i></div><div class="meta"><span id="num"></span><span id="mk"></span></div>
+<div class="card"><div class="ru" id="ru"></div><div class="es" id="es"></div><div class="aus" id="aus" hidden></div>
+<div class="ops" id="ops"></div><div class="ex" id="ex"></div></div>
+<button class="big next" id="nx">Дальше →</button>
+</section>
+<section id="out" hidden>
+<div class="res"><div class="score">Ваш уровень</div><div class="lvl" id="lvl"></div><h2 id="lname"></h2><div class="score" id="sc"></div><p id="ltxt"></p></div>
+<h3>Результат по уровням</h3><p class="note" style="text-align:left;margin:0 0 6px">Уровень засчитан, если в нём и во всех предыдущих не меньше 4 правильных из 6.</p><div id="bars"></div>
+<a class="gift" id="gift"><div><small>Подарок для вашего уровня</small><b id="gname"></b></div><span class="ar">→</span></a>
+<section class="cta"><div class="k" style="color:var(--yel)">Следующий шаг</div><h3>Хотите план занятий под ваш уровень?</h3>
+<p>Сделайте скриншот результата и напишите <span class="kw">УРОК</span> в директ — подберу программу под вашу цель: переезд, работа, путешествия или экзамен.</p>
+<a class="big light" href="https://ig.me/m/hola.soy.sebastian">Написать в директ</a></section>
+<h3 id="mh" hidden>Разбор ошибок</h3><div id="mist"></div>
+<button class="big light again" id="again">Пройти ещё раз</button>
+<p class="note"><a href="../" style="color:inherit">Все подарки и ссылки</a></p>
+</section>
+</main><footer>Испанский для жизни · 🇪🇸 🌎</footer>
+<script>
+const Q=[{"lv": "A1", "t": "g", "es": "Yo ___ de Colombia.", "ru": "Выберите правильный вариант.", "o": ["estoy", "soy", "tengo", "es"], "c": 1, "x": "Происхождение — всегда <b>ser</b>: <i>soy de…</i>", "m": "🇪🇸🌎", "n": "01"}, {"lv": "A1", "t": "g", "es": "¿Cuántos años ___?", "ru": "Выберите правильный вариант.", "o": ["eres", "haces", "estás", "tienes"], "c": 3, "x": "Возраст по-испански «имеют»: <b>tener</b> años.", "m": "🇪🇸🌎", "n": "02"}, {"lv": "A1", "t": "g", "es": "Me ___ mucho el café.", "ru": "Выберите правильный вариант.", "o": ["gustan", "gusto", "gustas", "gusta"], "c": 3, "x": "<b>Gusta</b> + одна вещь, <b>gustan</b> + несколько.", "m": "🇪🇸🌎", "n": "03"}, {"lv": "A1", "t": "g", "es": "El libro está ___ la mesa.", "ru": "Выберите правильный вариант.", "o": ["por", "en", "de", "a"], "c": 1, "x": "«На столе» — <b>en</b> la mesa (или <i>sobre</i>).", "m": "🇪🇸🌎", "n": "04"}, {"lv": "A1", "t": "g", "es": "Mi hermana es muy ___.", "ru": "Выберите правильный вариант.", "o": ["alta", "alto", "altos", "altas"], "c": 0, "x": "Прилагательное согласуется в роде: hermana → <b>alta</b>.", "m": "🇪🇸🌎", "n": "05"}, {"lv": "A1", "t": "a", "es": "Hola, me llamo Lucía y vivo en Madrid, pero soy de México.", "ru": "Послушайте. Где живёт Лусия?", "o": ["в Барселоне", "в Мехико", "в Мадриде", "в Боготе"], "c": 2, "x": "<i>Vivo en Madrid, pero soy de México</i> — живёт в Мадриде, родом из Мексики.", "m": "🇪🇸", "n": "06"}, {"lv": "A2", "t": "g", "es": "Ayer ___ al cine con mis amigos.", "ru": "Выберите правильный вариант.", "o": ["voy", "he ido", "fui", "iba"], "c": 2, "x": "Законченное действие с <i>ayer</i> — простое прошедшее: <b>fui</b>.", "m": "🇪🇸🌎", "n": "07"}, {"lv": "A2", "t": "g", "es": "Cuando era niño, ___ en el campo.", "ru": "Выберите правильный вариант.", "o": ["viví", "vivo", "vivía", "viviré"], "c": 2, "x": "Фон и привычки в прошлом — <b>imperfecto</b>: <i>vivía</i>.", "m": "🇪🇸🌎", "n": "08"}, {"lv": "A2", "t": "g", "es": "Mañana ___ a llover.", "ru": "Выберите правильный вариант.", "o": ["vas", "voy", "van", "va"], "c": 3, "x": "Ближайшее будущее: <b>ir a</b> + инфинитив → <i>va a llover</i>.", "m": "🇪🇸🌎", "n": "09"}, {"lv": "A2", "t": "g", "es": "Este regalo es ___ ti.", "ru": "Выберите правильный вариант.", "o": ["a", "de", "para", "por"], "c": 2, "x": "Получатель — <b>para</b>: <i>es para ti</i>.", "m": "🇪🇸🌎", "n": "10"}, {"lv": "A2", "t": "g", "es": "No tengo ___ dinero.", "ru": "Выберите правильный вариант.", "o": ["muy", "mucho", "mucha", "muchos"], "c": 1, "x": "Dinero — мужской род, ед. число: <b>mucho</b>. <i>Muy</i> — только перед прилагательным.", "m": "🇪🇸🌎", "n": "11"}, {"lv": "A2", "t": "a", "es": "El tren a Sevilla sale a las ocho y cuarto del andén tres.", "ru": "Послушайте. Во сколько отправляется поезд?", "o": ["в 3:15", "в 8:45", "в 7:45", "в 8:15"], "c": 3, "x": "<i>A las ocho y cuarto</i> — в 8:15. <i>Andén tres</i> — третья платформа.", "m": "🇪🇸", "n": "12"}, {"lv": "B1", "t": "g", "es": "Espero que ___ bien.", "ru": "Выберите правильный вариант.", "o": ["estarás", "estás", "estar", "estés"], "c": 3, "x": "После <b>espero que</b> — subjuntivo: <i>estés</i>.", "m": "🇪🇸🌎", "n": "13"}, {"lv": "B1", "t": "g", "es": "Si tengo tiempo, te ___.", "ru": "Выберите правильный вариант.", "o": ["llamé", "llamaría", "llamaré", "llamara"], "c": 2, "x": "Реальное условие: <b>si</b> + настоящее → будущее.", "m": "🇪🇸🌎", "n": "14"}, {"lv": "B1", "t": "g", "es": "Cuando ___ a Madrid, avísame.", "ru": "Выберите правильный вариант.", "o": ["llegues", "llegarás", "llegaste", "llegas"], "c": 0, "x": "<b>Cuando</b> о будущем — subjuntivo: <i>cuando llegues</i>. Русские часто ставят будущее время.", "m": "🇪🇸🌎", "n": "15"}, {"lv": "B1", "t": "g", "es": "Hace tres años que ___ español.", "ru": "Выберите правильный вариант.", "o": ["estudiaba", "estudié", "estudiara", "estudio"], "c": 3, "x": "<b>Hace… que</b> + настоящее = «уже три года учу» (и продолжаю).", "m": "🇪🇸🌎", "n": "16"}, {"lv": "B1", "t": "g", "es": "¿Me explicas la regla otra vez? — Claro, ahora ___ explico.", "ru": "Выберите правильный вариант.", "o": ["la te", "se la", "te la", "te le"], "c": 2, "x": "Сначала косвенное (<i>te</i>), потом прямое (<i>la</i> = la regla): <b>te la</b>.", "m": "🇪🇸🌎", "n": "17"}, {"lv": "B1", "t": "a", "es": "Al final no fuimos a la playa porque empezó a llover.", "ru": "Послушайте. Почему не поехали на пляж?", "o": ["было холодно", "не было машины", "пляж закрыли", "начался дождь"], "c": 3, "x": "<i>Porque empezó a llover</i> — потому что пошёл дождь.", "m": "🇪🇸🌎", "n": "18"}, {"lv": "B2", "t": "g", "es": "Si ___ más tiempo, viajaría por toda Latinoamérica.", "ru": "Выберите правильный вариант.", "o": ["tendría", "tenga", "tuviera", "tengo"], "c": 2, "x": "Нереальное условие: <b>si</b> + imperfecto de subjuntivo → condicional.", "m": "🌎", "n": "19"}, {"lv": "B2", "t": "g", "es": "Busco un piso que ___ cerca del centro.", "ru": "Выберите правильный вариант.", "o": ["esté", "estará", "está", "estaba"], "c": 0, "x": "Ищу то, чего ещё не знаю → subjuntivo: <i>que esté</i>. 🇪🇸 piso = 🌎 departamento.", "m": "🇪🇸", "n": "20"}, {"lv": "B2", "t": "g", "es": "Me pidió que le ___ con la mudanza.", "ru": "Выберите правильный вариант.", "o": ["ayudo", "ayudara", "ayude", "ayudaré"], "c": 1, "x": "<b>Pidió</b> (прошедшее) + que → прошедший subjuntivo: <i>ayudara</i>.", "m": "🇪🇸🌎", "n": "21"}, {"lv": "B2", "t": "g", "es": "Aunque ___ mañana, iremos a la excursión.", "ru": "Выберите правильный вариант.", "o": ["llueva", "lloverá", "llovió", "llueve"], "c": 0, "x": "<b>Aunque</b> о возможном будущем — subjuntivo: <i>aunque llueva</i>.", "m": "🇪🇸🌎", "n": "22"}, {"lv": "B2", "t": "v", "es": "Estoy hasta las narices.", "ru": "Что значит это выражение?", "o": ["я очень занят", "у меня насморк", "я в восторге", "мне всё надоело"], "c": 3, "x": "Разговорное 🇪🇸: <b>estar hasta las narices</b> — «сыт по горло».", "m": "🇪🇸", "n": "23"}, {"lv": "B2", "t": "a", "es": "Me dijo que me llamaría en cuanto llegara, pero todavía no sé nada de él.", "ru": "Послушайте. Что произошло?", "o": ["позвонил, как только приехал", "обещал позвонить, но не позвонил", "ждёт моего звонка", "не смог приехать"], "c": 1, "x": "<i>Me dijo que me llamaría… pero todavía no sé nada de él</i> — обещал, но пока ни слуху ни духу.", "m": "🇪🇸🌎", "n": "24"}, {"lv": "C1", "t": "g", "es": "No es que no ___, es que no puedo.", "ru": "Выберите правильный вариант.", "o": ["quiero", "quería", "querré", "quiera"], "c": 3, "x": "<b>No es que</b> + subjuntivo: <i>no es que no quiera</i>.", "m": "🇪🇸🌎", "n": "25"}, {"lv": "C1", "t": "g", "es": "Por mucho que ___, no lo vas a convencer.", "ru": "Выберите правильный вариант.", "o": ["insistas", "insistes", "insistirás", "insistieras"], "c": 0, "x": "<b>Por mucho que</b> = «сколько бы ни» → subjuntivo.", "m": "🇪🇸🌎", "n": "26"}, {"lv": "C1", "t": "g", "es": "De ___ sabido, no habría venido.", "ru": "Выберите правильный вариант.", "o": ["habiéndolo", "haberlo", "haberle", "haber"], "c": 1, "x": "<b>De + haber + причастие</b> = «если бы я знал»: <i>de haberlo sabido</i>.", "m": "🇪🇸🌎", "n": "27"}, {"lv": "C1", "t": "g", "es": "Esta mañana ___ las llaves en casa.", "ru": "Выберите правильный вариант.", "o": ["se me olvidaron", "me se olvidaron", "me olvidaron", "se olvidé"], "c": 0, "x": "«Случайно» забыл: <b>se me</b> olvidaron (глагол согласуется с <i>las llaves</i>).", "m": "🇪🇸🌎", "n": "28"}, {"lv": "C1", "t": "g", "es": "Tiene mucho talento; ___, le falta disciplina.", "ru": "Выберите правильный вариант.", "o": ["sin embargo", "es decir", "así que", "por lo tanto"], "c": 0, "x": "Противопоставление — <b>sin embargo</b> («однако»).", "m": "🇪🇸🌎", "n": "29"}, {"lv": "C1", "t": "a", "es": "Como no te des prisa, vas a perder el avión.", "ru": "Послушайте. Что значит эта фраза?", "o": ["не торопись, рейс задерживается", "если не поторопишься, опоздаешь на самолёт", "ты уже опоздал на самолёт", "ты торопишься, поэтому успеешь"], "c": 1, "x": "<b>Como</b> + subjuntivo = «если не…» (предупреждение). Ловушка: русские слышат «как» или «так как».", "m": "🇪🇸🌎", "n": "30"}],LV=[{"a": 0, "b": 6, "l": "A1", "name": "Начальный", "txt": "Вы делаете первые шаги. Самое важное сейчас — базовые глаголы (ser, estar, tener, ir) и фразы для жизни.", "gift": "40 фраз для поездки", "url": "40-fraz/"}, {"a": 7, "b": 12, "l": "A2", "name": "Элементарный", "txt": "Вы уже объясняетесь в простых ситуациях. Следующий шаг — уверенно говорить о прошлом и не путать pretérito и imperfecto.", "gift": "40 фраз для поездки", "url": "40-fraz/"}, {"a": 13, "b": 18, "l": "B1", "name": "Средний", "txt": "Вы говорите о многом, но subjuntivo и местоимения ещё подводят. Это как раз ошибки, которые выдают русского.", "gift": "20 ошибок, которые выдают русского", "url": "20-oshibok/"}, {"a": 19, "b": 24, "l": "B2", "name": "Выше среднего", "txt": "Сильный уровень! Чтобы звучать как носитель, нужны живые выражения и разница между Испанией и Латинской Америкой.", "gift": "30 слов: Испания vs Латам", "url": "30-slov/"}, {"a": 25, "b": 30, "l": "C1", "name": "Продвинутый", "txt": "Отлично! Осталась шлифовка: тонкие конструкции, разговорный язык и региональные различия.", "gift": "30 слов: Испания vs Латам", "url": "30-slov/"}],L='ABCD';let i=0,ans=[],cur=null,cb=null;
+const $=s=>document.querySelector(s);
+function stop(){if(cur){cur.pause();cb&&cb.classList.remove('on');cur=null;cb=null}}
+function play(b,src){const same=cb===b;stop();if(same)return;cur=new Audio(src);cb=b;b.classList.add('on');cur.play();cur.onended=stop}
+function fmt(s){return s.replace('___','<span class="gap"></span>')}
+function show(){
+  stop();const q=Q[i];$('#bar').style.width=(i/Q.length*100)+'%';
+  $('#num').textContent=`Вопрос ${i+1} / ${Q.length}`;$('#mk').textContent=q.t=='a'?'🎧 На слух':q.m;
+  $('#ru').textContent=q.ru;
+  if(q.t=='a'){$('#es').innerHTML='';$('#es').hidden=true;$('#aus').hidden=false;
+    $('#aus').innerHTML=`<button class="au" data-s="audio/${q.n}-normal.mp3"><span>▶</span>Слушать</button><button class="au slow" data-s="audio/${q.n}-lento.mp3"><span>▶</span>Медленно</button>`;
+    $('#aus').querySelectorAll('.au').forEach(b=>b.onclick=()=>play(b,b.dataset.s));}
+  else{$('#aus').hidden=true;$('#es').hidden=false;$('#es').innerHTML=q.t=='v'?`<mark>${q.es}</mark>`:fmt(q.es)}
+  $('#ops').innerHTML=q.o.map((o,k)=>`<button class="op" data-k="${k}"><b>${L[k]}</b><span>${o}</span></button>`).join('');
+  $('#ops').querySelectorAll('.op').forEach(b=>b.onclick=()=>pick(+b.dataset.k));
+  $('#ex').className='ex';$('#nx').className='big next';window.scrollTo({top:$('#quiz').offsetTop-10,behavior:'smooth'});
+}
+function pick(k){
+  const q=Q[i];ans[i]=k;const bs=$('#ops').querySelectorAll('.op');bs.forEach(b=>b.disabled=true);
+  bs[q.c].classList.add('ok');if(k!==q.c)bs[k].classList.add('bad');
+  const t=q.t=='a'?`<i>«${q.es}»</i><br>`:'';
+  $('#ex').innerHTML=(k===q.c?'<b>Верно!</b> ':'<b>Не совсем.</b> ')+t+q.x;$('#ex').className='ex show';setTimeout(()=>$('#nx').scrollIntoView({behavior:'smooth',block:'nearest'}),60);
+  $('#nx').innerHTML=i<Q.length-1?'Дальше →':'Узнать мой уровень →';$('#nx').className='big next show';
+}
+$('#nx').onclick=()=>{if(i<Q.length-1){i++;show()}else result()};
+function result(){
+  stop();$('#quiz').hidden=true;$('#out').hidden=false;
+  const ok=Q.map((q,k)=>ans[k]===q.c),sc=ok.filter(Boolean).length,per=['A1','A2','B1','B2','C1'].map(l=>Q.filter((q,k)=>q.lv==l&&ok[k]).length);let m0=0;while(m0<5&&per[m0]>=4)m0++;const r=LV[Math.max(0,m0-1)];
+  $('#lvl').textContent=r.l;$('#lname').textContent=r.name;$('#sc').textContent=`${sc} из ${Q.length} правильных`;$('#ltxt').textContent=r.txt;
+  $('#gift').href='../'+r.url;$('#gname').textContent=r.gift;
+  $('#bars').innerHTML=['A1','A2','B1','B2','C1'].map(l=>{const n=Q.filter((q,k)=>q.lv==l&&ok[k]).length;return `<div class="lv"><span>${l}</span><div class="t"><i style="width:${n/6*100}%"></i></div><span class="s">${n}/6</span></div>`}).join('');
+  const m=Q.map((q,k)=>ok[k]?'':`<div class="mis"><div class="q">${q.n}. ${q.t=='a'?'🎧 '+q.es:q.es.replace('___','…')}</div><div><span class="a">${q.o[q.c]}</span> · <span class="y">${q.o[ans[k]]}</span></div><div class="e">${q.x}</div></div>`).join('');
+  $('#mist').innerHTML=m||'<p class="mis">Ни одной ошибки — ¡enhorabuena! 🎉</p>';$('#mh').hidden=false;
+  window.scrollTo({top:$('#out').offsetTop-10,behavior:'smooth'});
+}
+$('#go').onclick=()=>{document.body.classList.add('run');$('#intro').hidden=true;$('#quiz').hidden=false;show()};
+$('#again').onclick=()=>{i=0;ans=[];$('#out').hidden=true;$('#quiz').hidden=false;show()};
+</script></body></html>
